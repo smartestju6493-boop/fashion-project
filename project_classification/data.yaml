@@ -1,0 +1,6 @@
+path: /content/yolo_dataset_kfashion  # 데이터셋 루트 경로
+train: train/images
+val: val/images
+
+nc: 4
+names: ['Top', 'Bottom', 'Outer', 'Dress']

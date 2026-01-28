@@ -1,0 +1,15 @@
+# 가상환경 및 시스템 파일
+venv/
+__pycache__/
+.DS_Store
+.env
+
+# 데이터 파일 (코드는 올리되, 무거운 데이터는 제외)
+datas/8seconds_images/
+datas/uniqlo_images/
+datas/zara_images/
+*.csv
+*.log
+
+# 임시 파일
+temp_data/

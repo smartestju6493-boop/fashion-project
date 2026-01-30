@@ -1,0 +1,30 @@
+[
+    {
+        "origin_file": "31851.jpg",
+        "category": "Top",
+        "vlm_data": {
+            "error": "'choices'"
+        }
+    },
+    {
+        "origin_file": "31851.jpg",
+        "category": "Bottom",
+        "vlm_data": {
+            "error": "'choices'"
+        }
+    },
+    {
+        "origin_file": "32361.jpg",
+        "category": "Dress",
+        "vlm_data": {
+            "error": "'choices'"
+        }
+    },
+    {
+        "origin_file": "563.jpg",
+        "category": "Dress",
+        "vlm_data": {
+            "error": "'choices'"
+        }
+    }
+]

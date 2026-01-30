@@ -1,0 +1,22 @@
+# 1. Docker 마운트 데이터 (절대 올리지 마세요!)
+postgres_data/
+hadoop_data/
+airflow-db-data/
+metastore_db/
+
+# 2. 파이썬 자동 생성 파일
+__pycache__/
+*.pyc
+*.pyo
+
+# 3. 로그 파일
+logs/
+*.log
+
+# 4. 가상환경
+fashion_env/
+venv/
+.env
+
+# 5. OS 파일 (맥/윈도우)
+.DS_Store
